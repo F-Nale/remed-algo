@@ -2,7 +2,7 @@
 date: 2026-12-28T12:29:00+07:00
 title: "CSS Tooltips (Tooltips & Tooltip Arrows)"
 group: "CSS"
-sorts: 1
+sorts: 33
 terms: "programing"
 owner: Muhamad Rayhan Athallah
 description: "Dokumentasi lengkap mengenai pembuatan, penempatan, animasi, dan penambahan panah (arrows) pada CSS Tooltips."
