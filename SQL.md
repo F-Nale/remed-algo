@@ -1,7 +1,7 @@
 ---
 date: 2026-12-28T09:30:00+07:00
 title: "MySQL Functions: String Functions (ASCII hingga UPPER)"
-group: "Database"
+group: "MySQL"
 sorts: 33
 terms: "programming"
 owner: Muhamad Rayhan Athallah
