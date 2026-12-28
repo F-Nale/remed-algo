@@ -1,7 +1,7 @@
 ---
 date: 2026-12-28T22:20:00+07:00
 title: "Raspberry Pi Flowing LEDs dengan Node.js dan onoff"
-group: "IoT & Hardware Programming"
+group: "Raspberry Pi"
 sorts: 33
 terms: "programing"
 owner: Muhamad Rayhan Athallah
