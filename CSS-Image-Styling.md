@@ -1,8 +1,8 @@
 ---
-date: 2026-12-28T12:36:00+07:00
+date: 2026-12-28T12:40:00+07:00
 title: "CSS Image Styling (Styling, Effects, Hover Overlays)"
 group: ""
-sorts: 1
+sorts: 33
 terms: "programing"
 owner: Muhamad Rayhan Athallah
 description: "Dokumentasi lengkap mengenai teknik penataan gambar di CSS, meliputi styling dasar, responsivitas, efek filter, dan animasi hover overlay."
