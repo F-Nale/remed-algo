@@ -2,7 +2,7 @@
 date: 2026-12-28T10:07:00+07:00
 title: "Dart Isolates"
 group: "Concurrency"
-sorts: 36
+sorts: 33
 terms: "programing"
 owner: Muhamad Rayhan Athallah
 description: "Dokumentasi mengenai konsep, atribut, contoh kode, dan kompatibilitas Dart Isolates untuk pemrosesan paralel dan konkurensi di Dart."
