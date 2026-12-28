@@ -2,7 +2,7 @@
 date: 2026-12-28T10:13:00+07:00
 title: "Java Map (HashMap, TreeMap, LinkedHashMap)"
 group: "Java Collections"
-sorts: 36
+sorts: 33
 terms: "programing"
 owner: Muhamad Rayhan Athallah
 description: "Dokumentasi lengkap mengenai antarmuka Map di Java beserta implementasi utamanya yaitu HashMap, TreeMap, dan LinkedHashMap berdasarkan referensi W3Schools."
