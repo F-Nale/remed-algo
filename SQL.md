@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28T09:47:00+07:00
+date: 2026-12-28T09:30:00+07:00
 title: "MySQL Functions: String Functions (ASCII hingga UPPER)"
 group: "Database"
 sorts: 33
@@ -7,6 +7,7 @@ terms: "programming"
 owner: Muhamad Rayhan Athallah
 description: "Dokumentasi lengkap mengenai fungsi-fungsi manipulasi string pada MySQL mulai dari ASCII hingga UPPER beserta contoh penggunaan dan kompatibilitasnya."
 ---
+
 ## General
 
 **MySQL String Functions** adalah kumpulan fungsi bawaan (*built-in functions*) di dalam sistem manajemen basis data relasional MySQL yang digunakan untuk memanipulasi, memformat, mencari, mengekstrak, dan menganalisis data bertipe teks atau string (seperti `CHAR`, `VARCHAR`, `TEXT`).
