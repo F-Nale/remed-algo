@@ -1,7 +1,7 @@
 ---
 date: 2026-12-28T10:07:00+07:00
 title: "Dart Isolates"
-group: "Concurrency"
+group: "Dart"
 sorts: 33
 terms: "programing"
 owner: Muhamad Rayhan Athallah
