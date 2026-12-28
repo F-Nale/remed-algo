@@ -1,7 +1,7 @@
 ---
 date: 2026-12-28T12:40:00+07:00
 title: "CSS Image Styling (Styling, Effects, Hover Overlays)"
-group: ""
+group: "CSS"
 sorts: 33
 terms: "programing"
 owner: Muhamad Rayhan Athallah
