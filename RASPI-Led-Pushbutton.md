@@ -1,7 +1,7 @@
 ---
 date: 2026-12-28T20:43:00+07:00
 title: "Raspberry Pi LED & Pushbutton"
-group: "Hardware & IoT"
+group: "Raspberry Pi"
 sorts: 33
 terms: "programing"
 owner: Muhamad Rayhan Athallah
