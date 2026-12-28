@@ -1,9 +1,9 @@
 ---
-date: 2026-12-24T09:00:00+07:00
+date: 2026-12-28T21:59:00+07:00
 title: "Tailwind Ring Width (Outline Focus)"
 group: "Tailwind"
 sorts: 33
-terms: "programing"
+terms: "styling"
 owner: Muhamad Rayhan Athallah
 description: "Dokumentasi utilitas Ring Width pada Tailwind CSS v2 untuk membuat outline ring berbasis box-shadow, indikator fokus, dan ring inset."
 ---
