@@ -11,7 +11,7 @@ description: "Dokumentasi lengkap mengenai teknik penataan gambar di CSS, melipu
 ## General
 CSS (*Cascading Style Sheets*) menyediakan berbagai properti untuk memanipulasi tampilan, tata letak, dan interaktivitas elemen gambar (`<img>`) pada halaman web. Melalui CSS Image Styling, pengembang dapat mengatur bentuk sudut gambar, menambahkan bingkai (*border*), memastikan gambar menyesuaikan ukuran layar secara responsif, menerapkan efek visual seperti *blur* atau *grayscale*, hingga membuat efek *hover overlay* (lapisan teks atau warna yang muncul saat kursor diarahkan ke atas gambar).
 
-Penggunaan CSS untuk menata gambar jauh lebih efisien dan fleksibel dibandingkan memodifikasi file gambar asli menggunakan perangkat lunak pengedit foto, karena memungkinkan perubahan gaya secara dinamis berdasarkan interaksi pengguna maupun ukuran layar perangkat (*responsive design*).
+Penggunaan CSS dapat menata gambar dengan CSS lebih praktis dan mudah disesuaikan daripada mengubah berkas gambar asli lewat aplikasi penyunting foto, sebab tampilannya dapat berubah secara langsung mengikuti tindakan pengguna atau dimensi layar perangkat (*responsive design*).
 
 ## Attribute
 Berikut adalah properti-properti utama CSS yang digunakan dalam *image styling*, efek visual, dan *hover overlay*:
