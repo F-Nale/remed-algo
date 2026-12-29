@@ -12,7 +12,7 @@ description: "Dokumentasi lengkap mengenai pembuatan dan penggunaan CSS Image Mo
 
 **CSS Image Modal** (sering juga disebut *Lightbox Modal*) adalah sebuah kotak dialog atau *popup* yang ditampilkan di bagian atas (menutupi) halaman web saat ini. Ketika pengguna mengklik sebuah gambar berukuran kecil (*thumbnail*), modal akan terbuka dan menampilkan gambar tersebut dalam ukuran penuh dengan latar belakang semi-transparan berwarna gelap agar perhatian pengguna terfokus pada gambar.
 
-Teknik ini tidak hanya mengandalkan CSS untuk pengaturan tata letak, posisi, animasi, dan efek visual (*overlay*), tetapi juga dikombinasikan dengan HTML sebagai struktur elemen dan JavaScript sederhana untuk menangani interaksi pengguna (seperti membuka modal saat gambar diklik dan menutupnya kembali saat tombol tutup ditekan).
+Teknik ini tidak hanya mengandalkan CSS untuk pengaturan tata letak, posisi, animasi, dan efek visual (overlay), tetapi juga dikombinasikan dengan HTML sebagai struktur elemen dan JavaScript sederhana untuk menangani interaksi pengguna (seperti membuka modal saat gambar diklik dan menutupnya kembali saat tombol tutup ditekan).
 
 ## Attribute
 
