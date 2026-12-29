@@ -1,6 +1,6 @@
 ---
 date: 2026-12-28T22:51:00+07:00
-title: "Tailwind Ring Width (Outline Focus)"
+title: "Tailwind Divide Width"
 group: "Tailwind"
 sorts: 33
 terms: "styling"
@@ -9,91 +9,82 @@ description: "Dokumentasi utilitas Ring Width pada Tailwind CSS v2 untuk membuat
 ---
 
 ## General
+**Tailwind Divide Width** adalah kelompok kelas utilitas pada Tailwind CSS yang digunakan untuk mengontrol ketebalan garis pemisah (*border*) di antara elemen-elemen anak (*child elements*) di dalam sebuah kontainer. Secara internal, utilitas ini bekerja menggunakan selektor turunan berdekatan (`> * + *`) sehingga garis pemisah hanya muncul di antara item yang bersebelahan—bukan di tepi luar pertama maupun terakhir.
 
-Utilitas **Ring Width** pada Tailwind CSS v2 digunakan untuk membuat cincin garis tepi (*outline ring*) dengan ketebalan tertentu menggunakan properti CSS `box-shadow`. Berbeda dengan `border` tradisional yang dapat memengaruhi kalkulasi ukuran kotak atau tata letak, ring utilitas bekerja melalui komposisi *variable* CSS (`--tw-ring-inset`, `--tw-ring-offset-width`, dan `--tw-ring-color`) sehingga dapat berdampingan dengan `shadow-{size}` pada elemen yang sama.
-
-Secara bawaan pada Tailwind CSS v2, ring memiliki warna biru semi-transparan yang menyerupai gaya fokus sistem, serta mendukung *variant* `responsive`, `focus`, dan `focus-within`.
+Utilitas ini terbagi menjadi dua arah utama: `divide-x-*` untuk garis pemisah antar elemen yang tersusun horizontal (sumbu X) dan `divide-y-*` untuk elemen yang tersusun vertikal (sumbu Y). Nilai bawaannya mencakup `0`, default (`1px`), `2` (`2px`), `4` (`4px`), dan `8` (`8px`), serta mendukung *arbitrary values* (seperti `divide-y-[3px]`) dan modifier arah balik (`divide-x-reverse`, `divide-y-reverse`).
 
 ## Attribute
-
-| Kelas / Atribut | Properti CSS / Perilaku Utama | Keterangan |
-| --- | --- | --- |
-| `ring-0` | `box-shadow: var(--tw-ring-inset) 0 0 0 calc(0px + var(--tw-ring-offset-width)) var(--tw-ring-color);` | Menghapus ketebalan ring (0px). |
-| `ring-1` | `box-shadow: var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color);` | Ring tipis berukuran 1px. |
-| `ring-2` | `box-shadow: var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);` | Ring berukuran 2px. |
-| `ring` | `box-shadow: var(--tw-ring-inset) 0 0 0 calc(3px + var(--tw-ring-offset-width)) var(--tw-ring-color);` | Ring bawaan (DEFAULT) berukuran 3px pada v2. |
-| `ring-4` | `box-shadow: var(--tw-ring-inset) 0 0 0 calc(4px + var(--tw-ring-offset-width)) var(--tw-ring-color);` | Ring berukuran 4px. |
-| `ring-8` | `box-shadow: var(--tw-ring-inset) 0 0 0 calc(8px + var(--tw-ring-offset-width)) var(--tw-ring-color);` | Ring tebal berukuran 8px. |
-| `ring-inset` | `--tw-ring-inset: inset;` | Memaksa ring tampil di bagian dalam elemen. |
+* **Utilitas Horizontal (`divide-x`, `divide-x-0`, `divide-x-2`, `divide-x-4`, `divide-x-8`):** Mengatur lebar *border* kiri/kanan di antara elemen anak yang berjajar ke samping.
+* **Utilitas Vertikal (`divide-y`, `divide-y-0`, `divide-y-2`, `divide-y-4`, `divide-y-8`):** Mengatur lebar *border* atas/bawah di antara elemen anak yang bertumpuk ke bawah.
+* **Utilitas Arah Balik (`divide-x-reverse`, `divide-y-reverse`):** Menyesuaikan sisi *border* ketika urutan elemen dibalik (misalnya dengan `flex-row-reverse` atau `flex-col-reverse`).
+* **Nilai Kustom / Arbitrary (`divide-x-[<nilai>]`, `divide-y-[<nilai>]`):** Menetapkan ketebalan pemisah spesifik di luar skala bawaan.
+* **Variant Modifiers:** Mendukung *breakpoint* responsif (`md:divide-y-8`), *state* (`hover:divide-y-8`), dan kombinasi warna pemisah (`divide-slate-200`).
 
 ## Example
-
-Contoh penerapan utilitas `ring-*` pada elemen HTML dan konfigurasi Tailwind CSS v2:
+Berikut lima contoh penggunaan kelas Divide Width pada struktur HTML + Tailwind CSS.
 
 ### code snipet 1
+Pemisah vertikal default (`1px`) pada daftar menu atau kartu bertumpuk:
 
 ```html
-<button class="ring-2 px-4 py-2 rounded">
-  Tombol Ring 2px
-</button>
+<div class="divide-y divide-gray-200">
+  <div class="py-3">Item 1</div>
+  <div class="py-3">Item 2</div>
+  <div class="py-3">Item 3</div>
+</div>
 ```
 
 ### code snipet 2
+Pemisah horizontal (`2px`) antar kolom dalam tata letak fleksibel:
 
 ```html
-<button class="px-4 py-2 rounded bg-blue-600 text-white focus:outline-none focus:ring-4">
-  Simpan Perubahan
-</button>
+<div class="flex divide-x-2 divide-gray-300">
+  <div class="px-4 py-2">Kolom A</div>
+  <div class="px-4 py-2">Kolom B</div>
+  <div class="px-4 py-2">Kolom C</div>
+</div>
 ```
 
 ### code snipet 3
+Menghapus pemisah pada rentang tertentu lalu mengaktifkannya kembali dengan `divide-*-0` dan *breakpoint* responsif:
 
 ```html
-<div class="p-4 rounded bg-slate-100 ring-2 ring-inset">
-  Konten di tepi layar dengan inset ring
+<div class="flex flex-col divide-y-4 md:flex-row md:divide-x-4 md:divide-y-0">
+  <div class="p-4">Panel 1</div>
+  <div class="p-4">Panel 2</div>
 </div>
 ```
 
 ### code snipet 4
+Menyesuaikan sisi garis pemisah saat urutan elemen dibalik (`flex-col-reverse` + `divide-y-reverse`):
 
 ```html
-<button class="md:ring-4 ring-1 px-4 py-2 rounded">
-  Responsif Ring Width
-</button>
+<div class="flex flex-col-reverse divide-y-2 divide-y-reverse divide-blue-500">
+  <div class="p-3">Pertama</div>
+  <div class="p-3">Kedua</div>
+  <div class="p-3">Ketiga</div>
+</div>
 ```
 
 ### code snipet 5
+Menggunakan *arbitrary value* untuk ketebalan garis pemisah kustom:
 
-```js
-// tailwind.config.js
-module.exports = {
-  theme: {
-    extend: {
-      ringWidth: {
-        DEFAULT: '2px',
-        '6': '6px',
-        '10': '10px',
-      },
-    },
-  },
-  variants: {
-    extend: {
-      ringWidth: ['hover', 'active'],
-    },
-  },
-}
+```html
+<div class="divide-y-[3px] divide-amber-500">
+  <div class="py-2">Bagian Atas</div>
+  <div class="py-2">Bagian Bawah</div>
+</div>
 ```
 
 ## Compability
 
-| Teknologi / Konteks | Tingkat Kompatibilitas | Catatan |
-| --- | --- | --- |
-| Tailwind CSS v2.x | Penuh (Native) | Fitur utama yang diperkenalkan pada rilis v2.0. |
-| Tailwind CSS v3.x | Kompatibel dengan penyesuaian | Mempertahankan kelas `ring-*` dan `ring-inset`, serta menambah dukungan *arbitrary value* `[...]`. |
-| CSS Custom Properties (`var()`) | Wajib | Diperlukan untuk komposisi `--tw-ring-inset`, `--tw-ring-offset-width`, dan `--tw-ring-color`. |
-| `box-shadow` & `shadow-*` | Kompatibel | Dapat dikombinasikan dengan utilitas bayangan standar. |
-| `outline` bawaan browser | Perlu perhatian | Umumnya dipasangkan dengan `focus:outline-none` atau gaya fokus aksesibel yang tetap kontras. |
+| Teknologi / Konteks | Status Kompatibilitas | Catatan |
+| :--- | :--- | :--- |
+| Tailwind CSS v2 & v3 | Didukung penuh | Tersedia sebagai utilitas bawaan `divide-x-*` dan `divide-y-*`. |
+| Tailwind CSS v4 | Perlu verifikasi migrasi | Periksa catatan rilis/konfigurasi proyek bila menggunakan ekosistem v4. |
+| CSS Grid multi-baris (`divide-x-*`) | Terbatas | Kurang ideal untuk grid multi-baris karena selektor `> * + *` tetap memengaruhi perpindahan baris. |
+| Nativewind (React Native) | Terbatas / Web-only | Utilitas `divide-x-*` / `divide-y-*` ditandai khusus web dan sempat mengalami penyesuaian pada v4. |
+| Browser modern (Chrome, Firefox, Safari, Edge) | Didukung penuh | Mengandalkan *border* CSS standar dan selektor *adjacent sibling*. |
 
 ## Reference
-
-* Tailwind Labs. (n.d.). *Ring Width - Tailwind CSS v2 Documentation*. https://v2.tailwindcss.com/docs/ring-width
+- Tailwind Labs. (n.d.). *Divide Width - Tailwind CSS v3 Documentation*. Tailwind CSS. https://v3.tailwindcss.com/docs/divide-width
