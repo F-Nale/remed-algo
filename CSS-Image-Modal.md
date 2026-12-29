@@ -2,7 +2,7 @@
 date: 2026-12-28T13:10:00+07:00
 title: "CSS Image Modal"
 group: "CSS"
-sorts: 33
+sorts: 51
 terms: "styling"
 owner: Muhamad Rayhan Athallah
 description: "Dokumentasi lengkap mengenai pembuatan dan penggunaan CSS Image Modal (Lightbox) untuk menampilkan gambar dalam tampilan penuh di atas halaman web."
